@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futura Ventures | Revenue Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Syncopate:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #000000;      /* 60% - Dark Background */
+            --accent: #FF4500;  /* 30% - OrangeRed Components/Animations */
+            --white: #FFFFFF;   /* 10% - Critical Text/Highlights */
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        .display-font { font-family: 'Syncopate', sans-serif; letter-spacing: 4px; }
+        .heading-font { font-family: 'Rajdhani', sans-serif; }
+
+        /* Animations */
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 1s cubic-bezier(0.19, 1, 0.22, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* 30% OrangeRed Components */
+        .btn-main {
+            background: var(--accent);
+            color: var(--bg);
+            font-weight: 800;
+            transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .btn-main:hover { 
+            transform: scale(1.05); 
+            box-shadow: 0 0 40px rgba(255, 69, 0, 0.8); 
+            background: var(--white);
+        }
+
+        .glass-card {
+            background: rgba(255, 69, 0, 0.05);
+            border: 1px solid var(--accent);
+            backdrop-filter: blur(15px);
+        }
+
+        .accent-border { border-color: var(--accent); }
+        .accent-text { color: var(--accent); }
+        
+        /* Large Text Typography */
+        .mega-text { font-size: clamp(3rem, 12vw, 15rem); line-height: 0.8; }
+        
+        /* Calculator Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            background: #1a1a1a;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            background: var(--accent);
+            margin-top: -8px;
+            cursor: pointer;
+            box-shadow: 0 0 15px var(--accent);
+        }
+
+        #social-popup { transform: translateX(150%); transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1); }
+        #social-popup.show { transform: translateX(0); }
+    </style>
+</head>
+<body class="selection:bg-orangered selection:text-black">
+
+    <nav class="fixed top-0 w-full z-[100] bg-black/95 h-20 flex items-center px-6 lg:px-16 border-b border-white/5">
+        <div class="flex justify-between items-center w-full max-w-7xl mx-auto">
+            <div class="display-font text-xl font-black italic accent-text">FUTURA</div>
+            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                <a href="#logic" class="hover:text-accent transition">The Protocol</a>
+                <a href="#projects" class="hover:text-accent transition">Deployments</a>
+                <a href="#calculator" class="hover:text-accent transition">Audit Leakage</a>
+                <a href="#founder" class="hover:text-accent transition">The Architect</a>
+            </div>
+            <button class="btn-main px-6 py-2 text-[10px] rounded">Request Consultation</button>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center pt-48 px-6 relative">
+        <div class="reveal text-center z-10 max-w-7xl">
+            <div class="inline-block px-4 py-1 border border-accent bg-accent/10 rounded-full mb-8">
+                <span class="text-[9px] uppercase tracking-[0.4em] accent-text font-bold animate-pulse">Operational Status: Limited to 6 Partnerships Q1 2026</span>
+            </div>
+            <h1 class="heading-font mega-text font-black mb-8 italic uppercase">
+                PLUG THE <br> <span class="accent-text">LEAK.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-3xl mb-12 max-w-4xl mx-auto font-light leading-relaxed">
+                Fragmented systems are costing you <span class="text-white">compounded capital</span>. We engineer high-performance <span class="text-white">Revenue Infrastructure</span> designed for scale, speed, and absolute market dominance.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="https://www.instagram.com/futura.ventures/"><button class="btn-main px-12 py-6 text-sm">Audit Your Infrastructure</button></a>
+                <div class="text-left border-l-2 border-accent pl-6">
+                    <p class="text-white font-black text-xl">$50,000.00+</p>
+                    <p class="accent-text text-[10px] uppercase tracking-widest font-bold">In Quantifiable Alpha Captured</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal mb-20">
+                <h2 class="display-font accent-text text-xs mb-4 uppercase tracking-[0.5em]">Active Operations</h2>
+                <h3 class="heading-font text-5xl md:text-7xl font-bold italic uppercase">Proven <span class="accent-text">Deployments</span></h3>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="reveal glass-card p-8 group hover:bg-accent/10 transition-all">
+                    <div class="text-gray-500 text-[10px] font-bold uppercase mb-4">Project Alpha // Fintech</div>
+                    <h4 class="heading-font text-2xl font-bold mb-4 uppercase italic">Automated Acquisition Hub</h4>
+                    <p class="text-gray-400 text-sm mb-6 font-light">Engineered a lead-capture engine that increased appointment volume by 215% in 30 days.</p>
+                    <div class="w-full h-1 bg-zinc-900"><div class="h-full bg-accent w-full"></div></div>
+                </div>
+                <div class="reveal glass-card p-8 group hover:bg-accent/10 transition-all">
+                    <div class="text-gray-500 text-[10px] font-bold uppercase mb-4">Project Sigma // E-Com</div>
+                    <h4 class="heading-font text-2xl font-bold mb-4 uppercase italic">Revenue Recovery Logic</h4>
+                    <p class="text-gray-400 text-sm mb-6 font-light">Custom abandonment infrastructure reclaiming $12k+ in monthly lost revenue.</p>
+                    <div class="w-full h-1 bg-zinc-900"><div class="h-full bg-accent w-full"></div></div>
+                </div>
+                <div class="reveal glass-card p-8 group hover:bg-accent/10 transition-all">
+                    <div class="text-gray-500 text-[10px] font-bold uppercase mb-4">Project Delta // SaaS</div>
+                    <h4 class="heading-font text-2xl font-bold mb-4 uppercase italic">Zero-Touch Onboarding</h4>
+                    <p class="text-gray-400 text-sm mb-6 font-light">Full-stack automation reducing manual support tickets by 80% for global users.</p>
+                    <div class="w-full h-1 bg-zinc-900"><div class="h-full bg-accent w-full"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="py-32 px-6 bg-zinc-950/50">
+        <div class="max-w-4xl mx-auto">
+            <div class="reveal text-center mb-20">
+                <h2 class="display-font accent-text text-xs mb-4 uppercase tracking-[0.5em]">Financial Forensics</h2>
+                <h3 class="heading-font text-5xl md:text-7xl font-bold italic uppercase">The Cost of <span class="accent-text">Inefficiency</span></h3>
+            </div>
+            
+            <div class="reveal glass-card p-10 md:p-16 rounded-sm border-2">
+                <div class="space-y-12">
+                    <div>
+                        <div class="flex justify-between mb-4">
+                            <label class="uppercase text-[10px] tracking-widest font-bold text-gray-500">Average Contract Value</label>
+                            <span id="ticket-label" class="text-white font-bold">$1,000</span>
+                        </div>
+                        <input type="range" id="ticket-slider" min="500" max="20000" step="500" value="1000">
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-4">
+                            <label class="uppercase text-[10px] tracking-widest font-bold text-gray-500">Uncaptured Monthly Inquiries</label>
+                            <span id="leads-label" class="text-white font-bold">12</span>
+                        </div>
+                        <input type="range" id="leads-slider" min="1" max="100" step="1" value="12">
+                    </div>
+                    <div class="pt-10 border-t border-accent/30 text-center">
+                        <p class="accent-text text-xs uppercase font-black mb-2">Total Recoverable Annual Revenue:</p>
+                        <div id="loss-display" class="heading-font text-6xl md:text-9xl font-black text-white">$144,000</div>
+                        <p class="text-gray-500 text-[9px] mt-6 uppercase tracking-[0.4em]">This is the tax you pay for using legacy processes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="logic" class="py-32 px-6 border-y border-accent/20">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="display-font accent-text text-xs mb-4 uppercase">System Architecture</h2>
+                <h3 class="heading-font text-5xl md:text-7xl font-bold mb-8 italic uppercase">Precision <br> Deployment.</h3>
+                <p class="text-gray-400 text-xl mb-8 font-light italic border-l-4 border-accent pl-6">
+                    "Websites are digital brochures. Infrastructure is a profit engine. We don't build for beauty; we build for high-velocity conversion."
+                </p>
+                <ul class="space-y-6">
+                    <li class="flex items-center gap-4 group">
+                        <div class="w-12 h-[1px] bg-accent transition-all group-hover:w-20"></div>
+                        <span class="text-sm uppercase font-bold tracking-widest text-white">Frictionless Lead Capture Systems</span>
+                    </li>
+                    <li class="flex items-center gap-4 group">
+                        <div class="w-12 h-[1px] bg-accent transition-all group-hover:w-20"></div>
+                        <span class="text-sm uppercase font-bold tracking-widest text-white">Automated Nurture Workflows</span>
+                    </li>
+                    <li class="flex items-center gap-4 group">
+                        <div class="w-12 h-[1px] bg-accent transition-all group-hover:w-20"></div>
+                        <span class="text-sm uppercase font-bold tracking-widest text-white">Full-Stack Operational Transparency</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="reveal glass-card p-12 aspect-square flex flex-col justify-center border-l-8">
+                <div class="text-accent display-font text-4xl mb-4 font-black">99.8%</div>
+                <p class="text-white text-xs uppercase tracking-[0.3em] font-bold mb-10">Uptime & Logic Reliability</p>
+                <div class="space-y-4">
+                    <div class="h-2 w-full bg-zinc-900 rounded-full overflow-hidden">
+                        <div class="h-full bg-accent animate-pulse" style="width: 85%"></div>
+                    </div>
+                    <p class="text-[9px] text-gray-500 uppercase font-bold">Standard Industry Benchmarks</p>
+                    <div class="h-2 w-full bg-zinc-900 rounded-full overflow-hidden">
+                        <div class="h-full bg-white" style="width: 100%"></div>
+                    </div>
+                    <p class="text-[9px] text-accent uppercase font-bold">FUTURA ARCHITECTURAL STANDARDS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-32 px-6 bg-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal text-center mb-20">
+                <h2 class="display-font accent-text text-xs mb-4 uppercase tracking-[0.5em]">Verified Alpha</h2>
+                <h3 class="heading-font text-5xl md:text-7xl font-bold italic uppercase">Partner <span class="accent-text">Intel</span></h3>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="reveal border-l-2 border-accent p-10 bg-zinc-950">
+                    <p class="text-gray-300 text-xl italic mb-8 font-light leading-relaxed">"FUTURA didn't just build a site; they built a fortress. Our team went from manually chasing leads to having a system that closes them while we sleep. The ROI was hit in 14 days."</p>
+                    <div>
+                        <p class="text-white font-black uppercase tracking-widest">Marcus V.</p>
+                        <p class="accent-text text-[10px] font-bold uppercase">CEO // Venture Capital Group</p>
+                    </div>
+                </div>
+                <div class="reveal border-l-2 border-accent p-10 bg-zinc-950">
+                    <p class="text-gray-300 text-xl italic mb-8 font-light leading-relaxed">"The level of technical logic Moshood brings is unparalleled. He understands the economic hemorrhage of manual tasks better than most 20-year veterans."</p>
+                    <div>
+                        <p class="text-white font-black uppercase tracking-widest">Sarah K.</p>
+                        <p class="accent-text text-[10px] font-bold uppercase">Operations Director // Scale AI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="founder" class="py-32 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-20">
+            <div class="reveal w-full md:w-2/5 aspect-[4/5] glass-card rounded-none border-2 p-2 relative">
+                <img src="Assets\ChatGPT Image Feb 10, 2026, 03_26_21 PM.png" alt="Founder" class="w-full h-full object-cover grayscale brightness-50">
+                <div class="absolute inset-0 bg-accent/20 mix-blend-overlay"></div>
+            </div>
+            <div class="reveal md:w-3/5">
+                <h3 class="display-font accent-text text-xs mb-6 uppercase tracking-[0.5em]">The Architect</h3>
+                <h4 class="heading-font text-6xl md:text-8xl font-black mb-8 italic uppercase text-white leading-none">Golden <br> Temidayo <br> Moshood</h4>
+                <p class="text-gray-400 text-xl font-light leading-relaxed mb-8">
+                    "I dismantle the legacy status quo. At 18, I am engineering the future of business efficiency from <span class="text-white">Kwara, Nigeria</span>. We don't seek vendors; we seek ambitious partners ready to deploy autonomous systems and achieve absolute market authority."
+                </p>
+                <div class="grid grid-cols-2 gap-10">
+                    <div class="border-t border-accent pt-6">
+                        <p class="text-white font-black text-2xl uppercase">Engineered Precision</p>
+                        <p class="accent-text text-[9px] font-bold uppercase">Bespoke Technical Stacks</p>
+                    </div>
+                    <div class="border-t border-accent pt-6">
+                        <p class="text-white font-black text-2xl uppercase">Rapid Deployment</p>
+                        <p class="accent-text text-[9px] font-bold uppercase">14-Day Infrastructure Rollout</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-40 text-center relative">
+        <div class="reveal">
+            <h2 class="heading-font text-5xl md:text-8xl font-black mb-12 uppercase italic text-white">RECLAIM YOUR <br> <span class="accent-text">REVENUE.</span></h2>
+            <a href="https://wa.me/message/VIW7XGD6LUTXP1"><button class="btn-main px-20 py-10 text-xl">Apply for Q1 Slot</button></a>
+            <div class="mt-24 display-font text-xl font-black opacity-20 accent-text">FUTURA VENTURES // 2026</div>
+        </div>
+    </footer>
+
+    <div id="social-popup" class="fixed bottom-10 right-10 z-[200] glass-card p-8 rounded-none shadow-2xl max-w-[320px] border-l-4">
+        <div class="flex items-center gap-5 mb-6">
+            <div class="w-14 h-14 bg-accent flex items-center justify-center font-black text-2xl text-black">G</div>
+            <div>
+                <p class="text-xs font-black text-white uppercase tracking-widest">Architect Mosh</p>
+                <p class="text-[10px] accent-text font-bold">@golden_temidayo_mosh</p>
+            </div>
+        </div>
+        <p class="text-[11px] text-gray-400 mb-6 leading-relaxed italic">"Tracking the evolution of autonomous business. Join the 1% building the future."</p>
+        <a href="https://instagram.com/golden_temidayo_mosh" target="_blank" class="block w-full text-center py-4 bg-accent text-black text-[10px] font-black uppercase tracking-widest hover:bg-white transition-colors">Enter The Inner Circle</a>
+        <button onclick="document.getElementById('social-popup').classList.remove('show')" class="absolute -top-4 -left-4 w-8 h-8 bg-black border border-accent text-accent rounded-full">&times;</button>
+    </div>
+
+    <script>
+        const ticketSlider = document.getElementById('ticket-slider');
+        const leadsSlider = document.getElementById('leads-slider');
+        const lossDisplay = document.getElementById('loss-display');
+        const ticketLabel = document.getElementById('ticket-label');
+        const leadsLabel = document.getElementById('leads-label');
+
+        function updateCalc() {
+            const ticket = parseInt(ticketSlider.value);
+            const leads = parseInt(leadsSlider.value);
+            const annualLoss = ticket * leads * 12;
+            
+            ticketLabel.innerText = `$${ticket.toLocaleString()}`;
+            leadsLabel.innerText = leads;
+            lossDisplay.innerText = `$${annualLoss.toLocaleString()}`;
+        }
+
+        ticketSlider.oninput = updateCalc;
+        leadsSlider.oninput = updateCalc;
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        setTimeout(() => {
+            document.getElementById('social-popup').classList.add('show');
+        }, 5000);
+    </script>
+</body>
+</html>
